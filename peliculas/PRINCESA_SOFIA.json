@@ -18,10 +18,8 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446969977476"
     ],
-    "URL_DIRECTA": "https://vd451.okcdn.ru/?expires=1797800822068&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.55&type=2&sig=ihLQ_qKtTLk&ct=0&urls=176.112.172.99&clientType=0&zs=43&id=6714834684548&rjr=8",
-    "URLS_DIRECTAS": [
-      "https://vd451.okcdn.ru/?expires=1797800822068&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.55&type=2&sig=ihLQ_qKtTLk&ct=0&urls=176.112.172.99&clientType=0&zs=43&id=6714834684548&rjr=8"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -42,9 +40,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446920956548"
     ],
-    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1797800824198&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=8ajDJYu0hEs&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8",
+    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1797824455474&srcIp=172.214.110.64&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=M04Qp7DjA2g&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd199.okcdn.ru/?expires=1797800824198&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=8ajDJYu0hEs&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
+      "https://vd199.okcdn.ru/?expires=1797824455474&srcIp=172.214.110.64&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=M04Qp7DjA2g&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
     ]
   },
   {
@@ -66,9 +64,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446912371332"
     ],
-    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1797800830537&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=nT-II77Cd78&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8",
+    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1797824458168&srcIp=172.214.110.64&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=XCIVA7xew_Y&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd601.okcdn.ru/?expires=1797800830537&srcIp=4.249.19.242&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=nT-II77Cd78&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8"
+      "https://vd601.okcdn.ru/?expires=1797824458168&srcIp=172.214.110.64&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=XCIVA7xew_Y&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8"
     ]
   }
 ]
