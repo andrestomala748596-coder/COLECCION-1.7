@@ -19,8 +19,10 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigibob-esponja-la-pelicula-2004-SBtHI42e4p7zyZMo"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w480p/8.3558411.2597927.1.0.1.1?md5=HkjLfz0qW5z_DFv80g6rmw&expires=1798061007",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w480p/8.3558411.2597927.1.0.1.1?md5=HkjLfz0qW5z_DFv80g6rmw&expires=1798061007"
+    ]
   },
   {
     "CATEGORIA": "BOB_ESPONJA",
@@ -42,7 +44,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigibob-esponja-en-busca-de-h1IXsfIqjJC3CbSp"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w480p/8.3551665.2597927.1.0.1.1?md5=3t4hqjZigPF9EZmZMx-L4A&expires=1798061010",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w480p/8.3551665.2597927.1.0.1.1?md5=3t4hqjZigPF9EZmZMx-L4A&expires=1798061010"
+    ]
   }
 ]
