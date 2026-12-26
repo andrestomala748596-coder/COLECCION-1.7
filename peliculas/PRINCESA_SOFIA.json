@@ -18,8 +18,10 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446969977476"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd451.okcdn.ru/?expires=1798349076728&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.55&type=2&sig=WdcCcib9-yw&ct=0&urls=176.112.172.99&clientType=0&zs=43&id=6714834684548&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd451.okcdn.ru/?expires=1798349076728&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=185.180.203.55&type=2&sig=WdcCcib9-yw&ct=0&urls=176.112.172.99&clientType=0&zs=43&id=6714834684548&rjr=8"
+    ]
   },
   {
     "CATEGORIA": "PRINCESA_SOFIA",
@@ -40,9 +42,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446920956548"
     ],
-    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1798324704982&srcIp=135.233.118.240&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=Hnc7h7v1J9M&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8",
+    "URL_DIRECTA": "https://vd199.okcdn.ru/?expires=1798349079863&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=2b6pyERz_9M&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd199.okcdn.ru/?expires=1798324704982&srcIp=135.233.118.240&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=Hnc7h7v1J9M&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
+      "https://vd199.okcdn.ru/?expires=1798349079863&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=95.163.35.42&type=3&sig=2b6pyERz_9M&ct=0&urls=185.226.55.54&clientType=0&zs=43&id=6714762726020&rjr=8"
     ]
   },
   {
@@ -64,7 +66,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/7446912371332"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://vd601.okcdn.ru/?expires=1798349082841&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=dF5JKFh8p4g&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8",
+    "URLS_DIRECTAS": [
+      "https://vd601.okcdn.ru/?expires=1798349082841&srcIp=4.242.63.36&pr=10&srcAg=CHROME&rjz=43&ms=178.237.29.64&type=1&sig=dF5JKFh8p4g&ct=0&urls=176.112.172.80&clientType=0&zs=43&id=6714749880964&rjr=8"
+    ]
   }
 ]
