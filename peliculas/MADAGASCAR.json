@@ -23,9 +23,9 @@
     ],
     "ID_VIDEO": null,
     "PLATAFORMA": "tokyvideo.com",
-    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=4XZzh_fDCJV68eg0M--e4A%3D%3D%2C1798494139",
+    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=nNuyNSLoxEpYAcio1uhhGg%3D%3D%2C1798517957",
     "URLS_DIRECTAS": [
-      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=4XZzh_fDCJV68eg0M--e4A%3D%3D%2C1798494139"
+      "https://cdnst95.tokyvideo.com/videos/824/824688/mp4/af7d04f587ef77190cf86e50ce585a430fff4cc5e3b64ebd68bcd98bbe103f4d.mp4?secure=nNuyNSLoxEpYAcio1uhhGg%3D%3D%2C1798517957"
     ]
   },
   {
@@ -47,9 +47,9 @@
     "URLS_OKRU": [
       "https://ok.ru/video/16210274290372"
     ],
-    "URL_DIRECTA": "https://vd686.okcdn.ru/?expires=1798495803552&srcIp=98.89.53.239&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.2&type=0&sig=y2Hn5DhMm3Y&ct=0&urls=185.226.55.63&clientType=0&zs=43&id=19064128932548&rjr=8",
+    "URL_DIRECTA": "https://vd686.okcdn.ru/?expires=1798520133738&srcIp=35.174.28.24&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.2&type=0&sig=bZ2nQBgrMdo&ct=0&urls=185.226.55.63&clientType=0&zs=43&id=19064128932548&rjr=8",
     "URLS_DIRECTAS": [
-      "https://vd686.okcdn.ru/?expires=1798495803552&srcIp=98.89.53.239&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.2&type=0&sig=y2Hn5DhMm3Y&ct=0&urls=185.226.55.63&clientType=0&zs=43&id=19064128932548&rjr=8"
+      "https://vd686.okcdn.ru/?expires=1798520133738&srcIp=35.174.28.24&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.2&type=0&sig=bZ2nQBgrMdo&ct=0&urls=185.226.55.63&clientType=0&zs=43&id=19064128932548&rjr=8"
     ]
   },
   {
@@ -72,9 +72,9 @@
     "URLS": [
       "https://www.tokyvideo.com/es/video/gigimadagascar-2-escape-a-africa-2008-latino-3"
     ],
-    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824691/mp4/a141db0ce82288ce963e424f133ab77e75f073e4aef2c70c8ba19e220fadb1f9.mp4?secure=237TSicxSxR0xYELoEDAig%3D%3D%2C1798495809",
+    "URL_DIRECTA": "https://cdnst95.tokyvideo.com/videos/824/824691/mp4/a141db0ce82288ce963e424f133ab77e75f073e4aef2c70c8ba19e220fadb1f9.mp4?secure=PamyAAZsj0MollUN3uT1bQ%3D%3D%2C1798520139",
     "URLS_DIRECTAS": [
-      "https://cdnst95.tokyvideo.com/videos/824/824691/mp4/a141db0ce82288ce963e424f133ab77e75f073e4aef2c70c8ba19e220fadb1f9.mp4?secure=237TSicxSxR0xYELoEDAig%3D%3D%2C1798495809"
+      "https://cdnst95.tokyvideo.com/videos/824/824691/mp4/a141db0ce82288ce963e424f133ab77e75f073e4aef2c70c8ba19e220fadb1f9.mp4?secure=PamyAAZsj0MollUN3uT1bQ%3D%3D%2C1798520139"
     ]
   },
   {
@@ -97,9 +97,7 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigilos-pinguinos-de-madagascar-2014-ul1QJscppfg3052n"
     ],
-    "URL_DIRECTA": "https://videa.hu/static/w720p/8.2918719.2521096.1.0.1.1?md5=f_-15xaHmMv09G92GbQjyQ&expires=1798438220",
-    "URLS_DIRECTAS": [
-      "https://videa.hu/static/w720p/8.2918719.2521096.1.0.1.1?md5=f_-15xaHmMv09G92GbQjyQ&expires=1798438220"
-    ]
+    "URL_DIRECTA": "",
+    "URLS_DIRECTAS": []
   }
 ]
