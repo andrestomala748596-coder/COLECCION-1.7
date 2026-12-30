@@ -19,8 +19,10 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigitrolls-2016-latino-h7XvP2rxTAbtRS7W"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3557562.2597927.1.0.1.1?md5=L3kqpBdNWpn_U3y_fEcNDg&expires=1798635691",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w720p/8.3557562.2597927.1.0.1.1?md5=L3kqpBdNWpn_U3y_fEcNDg&expires=1798635691"
+    ]
   },
   {
     "CATEGORIA": "TROLLS",
@@ -42,8 +44,10 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigitrolls-2-gira-mundial-2020-dOSDT0eMNOeRoFVO"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w480p/8.3557551.2597927.1.0.1.1?md5=lQ3H13ko6KPr1Ho4JAQxKA&expires=1798635693",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w480p/8.3557551.2597927.1.0.1.1?md5=lQ3H13ko6KPr1Ho4JAQxKA&expires=1798635693"
+    ]
   },
   {
     "CATEGORIA": "TROLLS",
@@ -65,7 +69,9 @@
     "URLS": [
       "https://videa.hu/videok/film-animacio/gigitrolls-3-se-armo-la-omut2yjSVLADQy31"
     ],
-    "URL_DIRECTA": "",
-    "URLS_DIRECTAS": []
+    "URL_DIRECTA": "https://videa.hu/static/w720p/8.3557538.2597927.1.0.1.1?md5=bIEKrf1LuoBoAmXFfgk-gg&expires=1798635696",
+    "URLS_DIRECTAS": [
+      "https://videa.hu/static/w720p/8.3557538.2597927.1.0.1.1?md5=bIEKrf1LuoBoAmXFfgk-gg&expires=1798635696"
+    ]
   }
 ]
