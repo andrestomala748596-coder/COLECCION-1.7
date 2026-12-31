@@ -20,10 +20,8 @@
       "https://ok.ru/video/15446472723182"
     ],
     "METODO": "MANUAL",
-    "URLS_DIRECTAS": [
-      "https://vd695.okcdn.ru/?expires=1798813007121&srcIp=52.159.247.229&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.11&type=7&sig=M-dxo5Wps4o&ct=0&urls=95.163.35.46&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
-    ],
-    "URL_DIRECTA": "https://vd695.okcdn.ru/?expires=1798813007121&srcIp=52.159.247.229&pr=10&srcAg=CHROME&rjz=43&ms=176.112.172.11&type=7&sig=M-dxo5Wps4o&ct=0&urls=95.163.35.46&clientType=0&zs=43&id=17368645176046&rjr=11&scl=5"
+    "URLS_DIRECTAS": [],
+    "URL_DIRECTA": ""
   },
   {
     "CATEGORIA": "KUNG_FU_PANDA",
